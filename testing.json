@@ -1,11 +1,15 @@
 {
   "version": "0.2.1",
   "notes": "First version that updates itself",
-  "pub_date": "2026-12-28T02:32:14.766Z",
+  "pub_date": "2026-12-28T10:50:00.969Z",
   "platforms": {
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZW9acmphTjNaSWJ4dDY2RkpGVzRXeWR6eVVOK21rTnBNUHpGY1hkNnRNQUYvSitUMXo2d3RFZXhFRk1ubFZoSkVJbk1wYkJnMHRMcTBscmd5VmFmUW0yNDJkYVJDWVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDI1MTA5CWZpbGU6TGFzZXItQ2lyY3VpdC0wLjIuMS1NYWMuYXBwLnRhci5negp2bm5McnBQZnp0QkkrTUx0elozWm12ZXYyT3VHRWg5YU44akFJcTg5SEFETWdTTDdyMXRaa2QyZytxRThnNkpRYWFpdU1Zd0M5UExGeW4wbTFWbjJBZz09Cg==",
       "url": "https://github.com/xsubin/laser-circuit-downloads/releases/download/v0.2.1/Laser-Circuit-0.2.1-Mac.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZW9acmphTjNaSWVTdm5hY1VEelNLb2dpWXVzYkFRYU9KY3d2alF3bG51amRGbmtmb09EaE5CQWxlRUdnNUZ5ME1Jd3dHckJVMDVzODMzQW1xTUZzZndoSUJTQkxHc0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU0OTg4CWZpbGU6TGFzZXItQ2lyY3VpdC0wLjIuMS1XaW5kb3dzLmV4ZQpvZlNlMmNad1gyUkxnc2RlRklXVEhvZGJzY3pqZTBlOWdLcGxDQTV4SzEwc2FDbTFYWmxBeElyMGV3MEJxSkRNaHQ1Z0tyUkt5YUFQZHVkSzhGR2xEQT09Cg==",
+      "url": "https://github.com/xsubin/laser-circuit-downloads/releases/download/v0.2.1/Laser-Circuit-0.2.1-Windows.exe"
     }
   }
 }
