@@ -1,15 +1,15 @@
 {
-  "version": "0.2.1",
-  "notes": "First version that updates itself",
-  "pub_date": "2026-12-28T10:50:00.969Z",
+  "version": "0.3.0",
+  "notes": "- Play has a new menu: join a game from the list, open your own, or play against bots. Ranked is not open yet.\n- In a custom game you choose your side by taking a bot's place, also when the match is already on.\n- A fast pulse moves your sight a little less while you aim.\n- The game needs less graphics memory.\n- If the graphics stop, the game now says so and lets you reload.\n- To play online, everybody needs this version.",
+  "pub_date": "2026-12-28T14:18:04.037Z",
   "platforms": {
-    "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZW9acmphTjNaSWJ4dDY2RkpGVzRXeWR6eVVOK21rTnBNUHpGY1hkNnRNQUYvSitUMXo2d3RFZXhFRk1ubFZoSkVJbk1wYkJnMHRMcTBscmd5VmFmUW0yNDJkYVJDWVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDI1MTA5CWZpbGU6TGFzZXItQ2lyY3VpdC0wLjIuMS1NYWMuYXBwLnRhci5negp2bm5McnBQZnp0QkkrTUx0elozWm12ZXYyT3VHRWg5YU44akFJcTg5SEFETWdTTDdyMXRaa2QyZytxRThnNkpRYWFpdU1Zd0M5UExGeW4wbTFWbjJBZz09Cg==",
-      "url": "https://github.com/xsubin/laser-circuit-downloads/releases/download/v0.2.1/Laser-Circuit-0.2.1-Mac.app.tar.gz"
-    },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZW9acmphTjNaSWVTdm5hY1VEelNLb2dpWXVzYkFRYU9KY3d2alF3bG51amRGbmtmb09EaE5CQWxlRUdnNUZ5ME1Jd3dHckJVMDVzODMzQW1xTUZzZndoSUJTQkxHc0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU0OTg4CWZpbGU6TGFzZXItQ2lyY3VpdC0wLjIuMS1XaW5kb3dzLmV4ZQpvZlNlMmNad1gyUkxnc2RlRklXVEhvZGJzY3pqZTBlOWdLcGxDQTV4SzEwc2FDbTFYWmxBeElyMGV3MEJxSkRNaHQ1Z0tyUkt5YUFQZHVkSzhGR2xEQT09Cg==",
-      "url": "https://github.com/xsubin/laser-circuit-downloads/releases/download/v0.2.1/Laser-Circuit-0.2.1-Windows.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZW9acmphTjNaSVg4ZFJWVkk4VHBWRXE4Sm5SYmp2OHkySXpuRHpwVHU5ODBzWTgrVHpDWWUrcklmdWxkR0pBSlU1a2ZlSVgzZ1p0TkdIN0pUMjJtbm1jYjNQM1BhaXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY3NDQyCWZpbGU6TGFzZXItQ2lyY3VpdC0wLjMuMC1XaW5kb3dzLmV4ZQp3RUhyNkJXd3NiRGR5dTVJWmdTSUJNSEU0WnplMEVWbGQ3dWFhMHpHSzN4aHlza1FqODEzNmw2RFc0enpGL1JuZWZuMnUyT0piQ2dKK0Y4TSttdFNDZz09Cg==",
+      "url": "https://github.com/xsubin/laser-circuit-downloads/releases/download/v0.3.0/Laser-Circuit-0.3.0-Windows.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZW9acmphTjNaSVhqWEMrSHdZWSszN0xGS1EwYlZmeWVMNmNBYzNxZEs2WVFLelJOOWd0ZE9aM1cyNVJ2K0JHa3VRc3ByTFVobERyVXBSNC8yTlNpNEIxRkZRWUgxbmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY3NDQyCWZpbGU6TGFzZXItQ2lyY3VpdC0wLjMuMC1NYWMuYXBwLnRhci5negoxR2cyOVVzbVN4YUVmTjhIUDR6RFhGV0UxbFRGeW1oS1cvbWpaRmtqZC9ZYVZtQVIyMTM4YnZmOVRGNHdvaXR1ZDhZdE1QV2dmY1ZVcjVzbEtBNmlBQT09Cg==",
+      "url": "https://github.com/xsubin/laser-circuit-downloads/releases/download/v0.3.0/Laser-Circuit-0.3.0-Mac.app.tar.gz"
     }
   }
 }
